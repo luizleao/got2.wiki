@@ -1,0 +1,1 @@
+© 2013 Luiz Leão, Powered by PHP, Bootstrap, jQuery, G.O.T.
