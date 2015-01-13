@@ -1,1 +1,1 @@
-Welcome to the got2 wiki!
+GOT v2 - Framework de Geração de Artefatos de Software utilizando [[PHP]], [[ORM]] e [[Templates]]
